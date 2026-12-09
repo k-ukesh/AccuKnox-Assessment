@@ -1,0 +1,440 @@
+{
+  "numFound": 15300,
+  "start": 0,
+  "numFoundExact": true,
+  "num_found": 15300,
+  "documentation_url": "https://openlibrary.org/dev/docs/api/search",
+  "q": "computer security",
+  "offset": null,
+  "docs": [
+    {
+      "author_name": [
+        "William Stallings"
+      ],
+      "first_publish_year": 2007,
+      "key": "/works/OL1864988W",
+      "title": "Computer security"
+    },
+    {
+      "author_name": [
+        "Dieter Gollmann"
+      ],
+      "first_publish_year": 1999,
+      "key": "/works/OL1972543W",
+      "title": "Computer security"
+    },
+    {
+      "author_name": [
+        "Deborah Russell",
+        "Sr. G.T Gangemi",
+        "Rick Lehtinen"
+      ],
+      "first_publish_year": 1991,
+      "key": "/works/OL3701088W",
+      "title": "Computer Security Basics"
+    },
+    {
+      "author_name": [
+        "Michael T. Goodrich"
+      ],
+      "first_publish_year": 2011,
+      "key": "/works/OL15455592W",
+      "title": "Introduction to computer security"
+    },
+    {
+      "author_name": [
+        "Matt Bishop"
+      ],
+      "first_publish_year": 2002,
+      "key": "/works/OL8020217W",
+      "title": "Computer Security"
+    },
+    {
+      "author_name": [
+        "John R. Vacca"
+      ],
+      "first_publish_year": 2016,
+      "key": "/works/OL21695140W",
+      "title": "Cloud Computing Security"
+    },
+    {
+      "author_name": [
+        "Wenliang Du"
+      ],
+      "first_publish_year": 2017,
+      "key": "/works/OL26437652W",
+      "title": "Computer Security"
+    },
+    {
+      "author_name": [
+        "Edward G. Amoroso"
+      ],
+      "first_publish_year": 1994,
+      "key": "/works/OL2299599W",
+      "title": "Fundamentals of Computer Security Technology"
+    },
+    {
+      "author_name": [
+        "Wm. Arthur Conklin"
+      ],
+      "first_publish_year": 2004,
+      "key": "/works/OL15111427W",
+      "title": "Principles of computer security"
+    },
+    {
+      "author_name": [
+        "John Slavio"
+      ],
+      "first_publish_year": 2016,
+      "key": "/works/OL29648897W",
+      "title": "Hacking"
+    },
+    {
+      "author_name": [
+        "Michael Goodrich",
+        "Roberto Tamassia"
+      ],
+      "first_publish_year": 2011,
+      "key": "/works/OL21429042W",
+      "title": "Introduction to Computer Security"
+    },
+    {
+      "author_name": [
+        "Alfred Basta"
+      ],
+      "first_publish_year": 2008,
+      "key": "/works/OL8759801W",
+      "title": "Computer security and penetration testing"
+    },
+    {
+      "author_name": [
+        "Peter T. Davis"
+      ],
+      "first_publish_year": 1996,
+      "key": "/works/OL3366462W",
+      "title": "Computer security for dummies"
+    },
+    {
+      "author_name": [
+        "Robert C. Newman"
+      ],
+      "first_publish_year": 2009,
+      "key": "/works/OL7946212W",
+      "title": "Computer security"
+    },
+    {
+      "author_name": [
+        "William Stallings"
+      ],
+      "first_publish_year": 2012,
+      "key": "/works/OL16117079W",
+      "title": "Computer security"
+    },
+    {
+      "author_name": [
+        "Chuck Easttom"
+      ],
+      "first_publish_year": 2006,
+      "key": "/works/OL5839426W",
+      "title": "Computer security fundamentals"
+    },
+    {
+      "author_name": [
+        "William Stallings",
+        "Lawrie Brown"
+      ],
+      "first_publish_year": 2007,
+      "key": "/works/OL21422028W",
+      "title": "Computer Security : Principles and Practice"
+    },
+    {
+      "author_name": [
+        "Seymour Bosworth",
+        "Michel E. Kabay"
+      ],
+      "first_publish_year": 2002,
+      "key": "/works/OL16927461W",
+      "title": "Computer security handbook"
+    },
+    {
+      "author_name": [
+        "Adam Dodson"
+      ],
+      "first_publish_year": 2016,
+      "key": "/works/OL20754412W",
+      "title": "Hacking"
+    },
+    {
+      "author_name": [
+        "Day, Paul (Computer security expert)"
+      ],
+      "first_publish_year": 2014,
+      "key": "/works/OL21539875W",
+      "title": "Cyber attack"
+    },
+    {
+      "author_name": [
+        "Wm. Arthur Conklin",
+        "Greg White",
+        "Chuck Cothren",
+        "Roger L. Davis",
+        "Dwayne Williams"
+      ],
+      "first_publish_year": 2015,
+      "key": "/works/OL19543249W",
+      "title": "Principles of Computer Security, Fourth Edition (Official Comptia Guide)"
+    },
+    {
+      "author_name": [
+        "Easttom, William (Chuck), II"
+      ],
+      "first_publish_year": 2013,
+      "key": "/works/OL21507171W",
+      "title": "Computer Security Fundamentals"
+    },
+    {
+      "author_name": [
+        "Easttom, William, II"
+      ],
+      "first_publish_year": 2022,
+      "key": "/works/OL28426546W",
+      "title": "Computer Security Fundamentals"
+    },
+    {
+      "author_name": [
+        "Richard Tammadge"
+      ],
+      "first_publish_year": 2002,
+      "key": "/works/OL9317150W",
+      "title": "The Complete Idiot's Guide to Computer Security"
+    },
+    {
+      "author_name": [
+        "Aman Kumar Jha"
+      ],
+      "first_publish_year": 2015,
+      "key": "/works/OL17110177W",
+      "title": "Hacking"
+    },
+    {
+      "author_name": [
+        "Charles P. Pfleeger",
+        "Charles P. Pfleeger",
+        "Shari Lawrence Pfleeger",
+        "Jonathan Margulies"
+      ],
+      "first_publish_year": 1989,
+      "key": "/works/OL11850142W",
+      "title": "Security in computing"
+    },
+    {
+      "author_name": [
+        "Marvin V. Zelkowitz",
+        "Marshall C. Yovits"
+      ],
+      "first_publish_year": 1995,
+      "key": "/works/OL7938163W",
+      "title": "Advances in Computers, Volume 49 (Advances in Computers)"
+    },
+    {
+      "author_name": [
+        "Edited by Thurber Astra"
+      ],
+      "first_publish_year": 2017,
+      "key": "/works/OL20213526W",
+      "title": "Computer Security Terminology"
+    },
+    {
+      "author_name": [
+        "Josef Pieprzyk",
+        "Thomas Hardjono",
+        "Jennifer Seberry"
+      ],
+      "first_publish_year": 2003,
+      "key": "/works/OL18563377W",
+      "title": "Fundamentals of computer security"
+    },
+    {
+      "author_name": [
+        "Joseph Idziorek"
+      ],
+      "first_publish_year": 2012,
+      "key": "/works/OL17491309W",
+      "title": "Computer Security Literacy"
+    },
+    {
+      "author_name": [
+        "William Stallings",
+        "Lawrie Brown"
+      ],
+      "first_publish_year": 2014,
+      "key": "/works/OL19547242W",
+      "title": "Computer Security: Principles and Practice (3rd Edition)"
+    },
+    {
+      "author_name": [
+        "Dennis Longley",
+        "Michael Shain"
+      ],
+      "first_publish_year": 1987,
+      "key": "/works/OL4639611W",
+      "title": "Data & computer security"
+    },
+    {
+      "author_name": [
+        "Paul C. van Oorschot"
+      ],
+      "first_publish_year": 2020,
+      "key": "/works/OL20846317W",
+      "title": "Computer Security and the Internet"
+    },
+    {
+      "author_name": [
+        "Matt Bishop"
+      ],
+      "first_publish_year": 2004,
+      "key": "/works/OL8020211W",
+      "title": "Introduction to Computer Security"
+    },
+    {
+      "author_name": [
+        "Leonard H. Fine"
+      ],
+      "first_publish_year": 1983,
+      "key": "/works/OL5200436W",
+      "title": "Computer security"
+    },
+    {
+      "author_name": [
+        "Andrew S. Tanenbaum",
+        "John David Wetherall",
+        "David J. Wetherall",
+        "Nickolas Feamster",
+        "David Wetherall",
+        "James F. Kurose",
+        "Keith W. Ross"
+      ],
+      "first_publish_year": 1981,
+      "key": "/works/OL1970691W",
+      "title": "Computer Networks"
+    },
+    {
+      "author_name": [
+        "Jae K. Shim"
+      ],
+      "first_publish_year": 2000,
+      "key": "/works/OL505169W",
+      "title": "The international handbook of computer security"
+    },
+    {
+      "author_name": [
+        "Seymour Bosworth"
+      ],
+      "first_publish_year": 2002,
+      "key": "/works/OL9385944W",
+      "title": "Computer Security Handbook"
+    },
+    {
+      "author_name": [
+        "Steven Levy"
+      ],
+      "first_publish_year": 1984,
+      "key": "/works/OL804638W",
+      "title": "Hackers"
+    },
+    {
+      "author_name": [
+        "Nina Godpole",
+        "Sunit Belapure"
+      ],
+      "first_publish_year": 2011,
+      "key": "/works/OL24534125W",
+      "title": "Cyber Security"
+    },
+    {
+      "author_name": [
+        "Smith, Martin R."
+      ],
+      "first_publish_year": 1989,
+      "key": "/works/OL3911393W",
+      "title": "Commonsense computer security"
+    },
+    {
+      "author_name": [
+        "Rituparna Chaki",
+        "Agostino Cortesi",
+        "Khalid Saeed",
+        "Nabendu Chaki"
+      ],
+      "first_publish_year": 2015,
+      "key": "/works/OL20730220W",
+      "title": "Advanced Computing and Systems for Security"
+    },
+    {
+      "author_name": [
+        "Wm. Arthur Conklin"
+      ],
+      "first_publish_year": 2012,
+      "key": "/works/OL16471304W",
+      "title": "Principles of computer security"
+    },
+    {
+      "author_name": [
+        "John Millar Carroll"
+      ],
+      "first_publish_year": 1977,
+      "key": "/works/OL3744594W",
+      "title": "Computer security"
+    },
+    {
+      "author_name": [
+        "R.R.C. Penfold"
+      ],
+      "first_publish_year": 1998,
+      "key": "/works/OL9575581W",
+      "title": "Computer Security"
+    },
+    {
+      "author_name": [
+        "Joshua S. Matos"
+      ],
+      "first_publish_year": 2016,
+      "key": "/works/OL20258297W",
+      "title": "Computer Security"
+    },
+    {
+      "author_name": [
+        "Keith J. Jones"
+      ],
+      "first_publish_year": 2005,
+      "key": "/works/OL5760349W",
+      "title": "Real digital forensics"
+    },
+    {
+      "author_name": [
+        "S. R. Chauhan",
+        "S. Jangra"
+      ],
+      "first_publish_year": 2020,
+      "key": "/works/OL21697031W",
+      "title": "Computer Security and Encryption"
+    },
+    {
+      "author_name": [
+        "James Nechvatal"
+      ],
+      "first_publish_year": 1991,
+      "key": "/works/OL4242918W",
+      "title": "Public-key cryptography"
+    },
+    {
+      "author_name": [
+        "June Jamrich Parsons",
+        "Dan Oja"
+      ],
+      "first_publish_year": 1996,
+      "key": "/works/OL2373712W",
+      "title": "Computer Concepts"
+    }
+  ]
+}
